@@ -37,8 +37,8 @@ Antwort in den gemessenen Reihen: Die Häufigkeit des Durchfallens geht mit dem 
 * **Gemessene Reihen** (eingefroren in `zsc_eingefroren.json`, erzeugt und geprüft mit `tools/zsc_make_tables.py`): **haupt** (Kürzeste-Kanten-Netz, n = 8 und 10, Grad 3 und 4, je 100 Netze P, alle Beschriftungen und Dichten), **zufallP** (P mit Zufallskanten, nur zufällig beschriftet),
   **n12** (n = 12, je Grad 60 Netze P) und **wdh** (unabhängige Wiederholung nur der geografischen Beschriftung, n = 8, 10, 12, je 30 Netze P, andere Seeds). Messseeds ab 2 000 000, Zufalls-Seeds der Oberfläche liegen darunter (9 000 bis 99 029).
   Die Kriterien K1 bis K4 stehen im Kopf von `tools/zsc_make_tables.py`, geschrieben vor dem ersten Messlauf.
-* **Literatur** (Einordnung, nicht erneut geprüft): Modiano und Narula-Tam, IEEE Journal on Selected Areas in Communications 2002 (Überleben bei Einbettung der Leitungen; Lesestufe: aus dem Gedächtnis); Kurant und Thiran, arXiv cs/0604053 (Mehrfachausfälle; Abstract gelesen).
-  Dass die Existenzfrage NP-vollständig ist, steht dort; die Demo beweist es nicht. Vor Veröffentlichung am Original prüfen.
+* **Literatur:** Modiano und Narula-Tam, *Survivable lightpath routing: a new approach to the design of WDM-based networks*, IEEE Journal on Selected Areas in Communications 20(4), 2002, 800–809 (gelesen in der [Autorenfassung](https://www.mit.edu/~modiano/papers/T8.pdf), LIDS Report 2552; die Satznummern folgen diesem Bericht): Schnittbedingung (Theorem 1), NP-Vollständigkeit bei Ausfall einer einzelnen Faser (Theorem 2), Ringe (Corollary 1).
+  Kurant und Thiran, [arXiv cs/0604053](https://arxiv.org/abs/cs/0604053): Überlebensfähigkeit bei mehreren gleichzeitigen Faserausfällen. Dass die Existenzfrage NP-vollständig ist, zeigt die Arbeit von Modiano und Narula-Tam; die Demo beweist es nicht.
 
 ## Befunde (gemessen, keine Behauptungen)
 
@@ -133,7 +133,7 @@ Ring über dem Kreis mit 4 Knoten: 0 von 16, eine Zusatzleitung genügt; Pentagr
 * **„Keine Wegwahl“** heißt: das ganzzahlige Programm ist unlösbar (HiGHS Status 2); bei erreichter Zeitgrenze steht „ohne Aussage“. Gegengeprüft mit CP-SAT (B8) und für n ≤ 6 mit einer Aufzählung (mit Rechengrenze in Suchknoten); ein Beweis im strengen Sinn ist es nicht.
 * **Die beste gefundene Wegwahl** bei „keine Wegwahl“ (App, Experiment 2) ist für n > 6 eine Heuristik (Koordinatenabstieg über Wege mit höchstens zwei Fasern mehr als der kürzeste), nicht als minimal bewiesen; für n ≤ 6 ist die Zahl nur dann über alle Wegwahlen bewiesen, wenn es höchstens 30.000 Wegwahlen gibt (in einer Stichprobe der Prüfung bei n = 6 traf das auf 3,4 % der Instanzen ohne Wegwahl zu); sonst gilt auch dort die Heuristik, und die App schreibt „beste gefundene, nicht bewiesen“.
 * **Rechenzeiten** sind Messungen eines Rechners unter Last und nur als Verteilung gedacht; die Erwartung einer zwei- bis dreifachen Zeit in der Cloud ist eine Schätzung, keine Messung. Je Serie in Experiment 1 läuft das Programm höchstens etwa 8 Sekunden, der Rest einer Serie zählt als „ohne Aussage“.
-* **Literatur:** Modiano und Narula-Tam (2002) und Kurant und Thiran (arXiv cs/0604053) sind nur eingeordnet, nicht an den Originalen geprüft.
+* **Literatur:** Von Modiano und Narula-Tam (2002) stammen die Schnittbedingung, die NP-Vollständigkeit und die Aussage zum Ring (siehe Modell und Methodik); die Zahlen dieser README sind eigene Messungen, keine aus der Literatur.
 * **Urheberschaft:** Idee, Modell, Code und Erklärtexte dieser Demo sind KI-gestützt entstanden; die Prüfung erfolgte automatisiert (Tests, Orakel, zweites Verfahren) und durch Stichproben.
 
 ## Verifikation

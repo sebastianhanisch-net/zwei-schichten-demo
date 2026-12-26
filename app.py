@@ -368,7 +368,7 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
   (Monotonie: Leitungen dazu können nichts verderben). Die Null bei geografischer Beschriftung ist deshalb zu einem nicht bezifferten Teil Bauart, kein Naturgesetz.
 * Die drei geografischen Varianten (q = 0, 0,25, 1) teilen Netz P und meist (in etwa zwei Dritteln der Netze) den Ring: Sie sind **keine drei unabhängigen Bestätigungen**.
 * Die Zunahme von (a) mit der Knotenzahl ist in der Messreihe **nicht bestätigt** (siehe README).
-* Literatur: Die Existenzfrage ist als NP-vollständig bekannt (Modiano und Narula-Tam, 2002; Kurant und Thiran, arXiv cs/0604053, behandelt Mehrfachausfälle). Nur Abstract bzw. Gedächtnis; vor Veröffentlichung am Original prüfen.
+* Literatur: Dass die Existenzfrage bei Ausfall einer einzelnen Faser NP-vollständig ist, zeigen Modiano und Narula-Tam (2002, Theorem 2; Autorenfassung: LIDS Report 2552); die Schnittbedingung steht dort als Theorem 1, die Aussage zum Ring als Corollary 1. Kurant und Thiran (arXiv cs/0604053) behandeln Mehrfachausfälle.
 
 **Bekannte Probleme und Unsicherheiten**
 * Rechenzeiten sind Messungen eines Rechners unter Last, nur als Verteilung gedacht: Das Programm brauchte in den {EV.tausend(kern['zeit']['m'])} Instanzen mit durchgefallener kürzester Wegwahl im Median {kern['zeit']['median']} ms, in 99 % der Fälle höchstens {kern['zeit']['p99']} ms, im ungünstigsten Fall {EV.de(kern['zeit']['max'] / 1000, 1)} s. Reicht die Zeitgrenze nicht, steht „ohne Aussage“.
